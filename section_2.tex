@@ -1,0 +1,50 @@
+\section{Estado del Arte y Antecedentes}
+
+\subsection{2.1 Percepción Remota Satelital}
+
+Resulta revelador observar cómo la percepción remota desde el espacio ha transformado nuestra capacidad de observar el planeta a escalas antes inimaginables. Satélites de observación de la Tierra, equipados con sensores multiespectrales e hiperespectrales, entregan información valiosa sobre cambios en la cobertura vegetal, temperatura superficial y dinámicas oceánicas. Aun así, estas plataformas enfrentan restricciones inherentes que limitan su utilidad en aplicaciones que demandan respuesta rápida.
+
+Uno de los desafíos persistentes surge al analizar la resolución temporal. Aunque constelaciones modernas como Sentinel o Landsat mejoran la revisit time, en muchos casos estudiados todavía quedan huecos críticos de horas o días. Esto resulta especialmente problemático en eventos dinámicos como incendios forestales, inundaciones o contaminación repentina. Además, las condiciones atmosféricas —nubes, aerosoles— tienden a degradar la calidad de los datos ópticos, forzando reliance en sensores radar (SAR) que, aunque más robustos, generan volúmenes masivos de datos difíciles de procesar en tiempo real.
+
+En la práctica, estos sistemas destacan en cobertura global y consistencia a largo plazo. No obstante, cabe matizar que su naturaleza pasiva o de baja frecuencia los hace menos idóneos para el monitoreo de parámetros microambientales precisos en terreno heterogéneo.
+
+\subsection{2.2 Redes IoT Terrestres en Monitoreo Ambiental}
+
+Particularmente llamativo es el hecho de que las redes de sensores IoT terrestres hayan experimentado una explosión de despliegues en la última década, ofreciendo granularidad que los satélites simplemente no pueden igualar. Nodos distribuidos miden humedad del suelo, calidad del aire, niveles de agua o biodiversidad con alta frecuencia y precisión local. 
+
+Zhang y Wang (2026) revisan exhaustivamente sistemas inteligentes que integran IoT con edge computing para analytics en tiempo real, demostrando cómo el procesamiento cercano al sensor reduce drásticamente latencia y consumo de ancho de banda en escenarios ambientales. En muchos casos estudiados, estos enfoques logran detección temprana de anomalías que sistemas centralizados pasan por alto. 
+
+Sin embargo, la experiencia acumulada revela limitaciones serias. La cobertura queda confinada a áreas accesibles con infraestructura de energía y conectividad. En regiones remotas o extremas —selvas densas, montañas, polos— los nodos sufren fallos frecuentes por batería, interferencias o daño físico. La escalabilidad también presenta cuellos de botella: miles de sensores generan flujos de datos que rápidamente saturan redes LPWAN tradicionales. Aunque el edge computing mitiga parte del problema, la integración inteligente de múltiples modalidades sigue siendo un área madura solo parcialmente.
+
+\subsection{2.3 Integraciones Híbridas Previas}
+
+Lejos de ser un asunto resuelto, la convergencia entre percepción remota satelital y redes IoT terrestres ha generado un cuerpo de trabajo prometedor pero todavía fragmentado. Arquitecturas híbridas satelital-terrestres (HSTNs) han avanzado significativamente, especialmente en el contexto de evolución hacia 6G. 
+
+Tirmizi et al. (2022) ofrecen un survey comprehensivo que subraya cómo estas redes combinan la cobertura ubicua de los satélites con la capacidad de los sistemas terrestres, habilitando soporte robusto para IoT en escenarios remotos. Su análisis revela oportunidades sustanciales para aplicaciones ambientales, aunque la mayoría de implementaciones priorizan conectividad genérica sobre fusión semántica de datos multi-fuente. 
+
+Particularmente crítico resulta el aspecto de seguridad. Ahmad et al. (2024) abordan frameworks basados en IA para reforzar protección en redes IoT satelitales, destacando vulnerabilidades únicas en entornos híbridos expuestos a amenazas remotas y computación de alto rendimiento. En contextos ambientales, donde los datos pueden informar decisiones de política pública o respuesta a desastres, estas consideraciones de ciberseguridad no son opcionales.
+
+\begin{table}[h]
+\centering
+\caption{Comparativa de tecnologías de percepción y monitoreo ambiental}
+\label{tab:comparativa_tecnologias}
+\begin{tabular}{lcccc}
+\hline
+Tecnología & Cobertura & Resolución Espacial & Frecuencia de Muestreo & Consumo Energético \\
+\hline
+Percepción Satelital & Global & Media-Baja & Baja-Media & N/A (espacial) \\
+IoT Terrestre & Local/Regional & Alta & Alta & Alto (nodos) \\
+Híbridas Previas & Ubicua & Variable & Media & Medio \\
+Propuesta & Ubicua & Alta & Alta & Optimizado \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{fig2.png}
+\caption{Evolución temporal del número de publicaciones en percepción remota, IoT ambiental y redes híbridas satelital-terrestres (2018-2026).}
+\label{fig:evolucion_publicaciones}
+\end{figure}
+
+En síntesis, aunque los trabajos previos establecen bases sólidas, persisten brechas importantes en la fusión inteligente orientada a misiones ambientales específicas, la optimización energética conjunta y la validación en despliegues a escala real. Estas observaciones motivan directamente la arquitectura que desarrollamos en las secciones siguientes.

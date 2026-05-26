@@ -1,0 +1,20 @@
+{
+    "fig1.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, sin sombras, sin gradientes, sin texto incrustado. Muestra arquitectura híbrida de percepción remota: satélites en órbita conectados a gateways terrestres, nodos IoT distribuidos en ecosistema (bosque, río, sensores), capas edge computing, fusión de datos hacia nube central. Usa líneas limpias, iconos simples de satélite, antenas, sensores y flechas de flujo de datos. Estilo IEEE técnico claro y profesional."
+    },
+    "fig2.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, sin sombras, sin gradientes, sin texto incrustado. Gráfico de líneas y barras combinado mostrando evolución temporal de publicaciones académicas de 2018 a 2026. Tres líneas: Percepción Remota Satelital (azul), IoT Terrestre Ambiental (gris oscuro), Integraciones Híbridas (azul más intenso). Eje X: años 2018-2026, Eje Y: número de publicaciones. Estilo IEEE limpio con marcadores circulares simples, líneas sólidas y leyenda clara posicionada. Aspecto profesional de diagrama técnico vectorial."
+    },
+    "fig3.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, sin sombras, sin gradientes, sin texto incrustado. Diagrama arquitectónico claro de red híbrida: satélites en la parte superior conectados vía enlaces NTN a gateways terrestres. Nodos IoT distribuidos en paisaje ambiental (íconos simples de sensores en bosque/terreno). Capas verticales etiquetadas: Satelital, Gateways, Edge Computing, Cloud. Flechas de flujo de datos bidireccionales, bloques de fusión multi-sensor y orquestador de conectividad. Estilo vectorial técnico IEEE profesional, líneas limpias y organización jerárquica."
+    },
+    "fig4.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, sin sombras, sin gradientes, sin texto incrustado. Conjunto de cuatro gráficos comparativos en una sola figura IEEE: (a) Cobertura vs Tiempo, (b) Latencia promedio por escenario, (c) F1-Score por tipo de evento, (d) Consumo energético acumulado. Cuatro líneas o barras por métrica: Satelital (azul claro), Terrestre (gris), Híbrido referencia y Propuesta (azul cobalto intenso). Ejes limpios, leyenda clara, marcadores simples. Estilo vectorial técnico profesional."
+    },
+    "fig5.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, sin sombras, sin gradientes, sin texto incrustado. Matriz SWOT cuadrada dividida en cuatro cuadrantes claramente separados por líneas gruesas: Fortalezas (top-left), Debilidades (top-right), Oportunidades (bottom-left), Amenazas (bottom-right). Cada cuadrante contiene 3-4 bullets cortos con texto placeholder en estilo limpio. Estilo vectorial técnico IEEE profesional, simétrico, con encabezados en azul cobalto y bordes gris técnico. Aspecto de tabla diagramática clara y académica."
+    },
+    "fig7.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, sin sombras, sin gradientes, sin texto incrustado. Diagrama conceptual de hoja de ruta futura: línea temporal horizontal de 2026 a 2030 con hitos clave (Integración 6G NTN, Edge IA federada, Sensores cuánticos, Despliegues a escala global). Iconos simples técnicos conectados por flechas, bloques de tecnologías y aplicaciones ambientales. Estilo vectorial IEEE limpio y profesional."
+    }
+}

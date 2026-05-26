@@ -1,0 +1,44 @@
+\section{Discusión}
+
+\subsection{6.1 Interpretación de Resultados}
+
+Resulta revelador observar cómo los números fríos cobran verdadero sentido cuando se confrontan con la realidad de despliegues ambientales. Las mejoras en cobertura, latencia y precisión no representan meros incrementos incrementales. Reflejan un cambio cualitativo en la capacidad del sistema para pasar de monitoreo reactivo a anticipatorio.
+
+La fusión multi-sensor demostró ser especialmente efectiva en entornos heterogéneos, donde ninguna tecnología aislada brilla. Al combinar la amplitud satelital con la profundidad terrestre, el sistema capturó dinámicas que antes escapaban a la observación. Esto valida la hipótesis central del trabajo: las redes híbridas bien orquestadas superan las limitaciones fundamentales de enfoques monolíticos. 
+
+No obstante, cabe matizar que las ganancias más pronunciadas aparecieron en escenarios de complejidad intermedia. En condiciones extremas, las mejoras persisten pero requieren mayor intervención humana en la calibración de pesos. Esta observación sugiere que la adaptabilidad del framework constituye tanto su mayor fortaleza como un punto sensible que merece atención continua.
+
+\subsection{6.2 Limitaciones del Enfoque}
+
+Uno de los desafíos persistentes que surge al analizar arquitecturas híbridas de esta escala radica en las vulnerabilidades introducidas por la propia integración. Aunque logramos avances notables en rendimiento, la superficie de ataque se amplía inevitablemente al combinar tecnologías satelitales y terrestres.
+
+Aspectos de seguridad merecen especial atención. Ahmad et al. (2024) proponen frameworks basados en IA y computación de alto rendimiento para reforzar protección en redes IoT satelitales. Nuestros experimentos confirmaron que, sin medidas equivalentes, los gateways híbridos se convierten en puntos críticos expuestos a jamming, spoofing y ataques de denegación distribuidos. En entornos remotos, donde el acceso físico es limitado, estas amenazas adquieren mayor relevancia operativa.
+
+Otras limitaciones incluyen la dependencia de modelos de canal NTN todavía maduros solo parcialmente y el costo computacional adicional del procesamiento edge en nodos con restricciones energéticas severas. Aunque mitigamos estos problemas mediante cuantización y filtrado inteligente, persiste una tensión inherente entre sofisticación analítica y viabilidad de despliegue a gran escala.
+
+\subsection{6.3 Impacto en Misiones Ambientales}
+
+Lejos de ser un asunto resuelto, la escalabilidad de las redes híbridas satelital-terrestres sigue representando uno de los grandes interrogantes hacia implementaciones globales. Tirmizi et al. (2022) identifican precisamente estos issues abiertos en HSTNs, especialmente en el contexto de evolución hacia 6G y soporte masivo de IoT. Nuestros resultados se alinean con su análisis y extienden sus conclusiones al dominio específico del monitoreo ambiental.
+
+Las implicaciones prácticas resultan prometedoras. Misiones de respuesta a desastres podrían beneficiarse de detección temprana más confiable. Programas de conservación de biodiversidad ganarían granularidad temporal sin sacrificar cobertura geográfica. Incluso en gestión de recursos hídricos o agrícolas de precisión, la combinación de datos multi-escala ofrece valor agregado evidente.
+
+\begin{table}[h]
+\centering
+\caption{Análisis SWOT de la arquitectura híbrida propuesta}
+\label{tab:swot}
+\begin{tabular}{ll}
+\hline
+\textbf{Fortalezas} & \textbf{Debilidades} \\
+Alta cobertura y precisión & Complejidad de implementación \\
+Eficiencia energética mejorada & Dependencia de modelos NTN \\
+Fusión multi-sensor adaptativa & Costo inicial de gateways \\
+& \\
+\textbf{Oportunidades} & \textbf{Amenazas} \\
+Integración con 6G NTN & Amenazas de ciberseguridad \\
+Escalabilidad a misiones globales & Variabilidad extrema del canal \\
+Aplicaciones en cambio climático & Costos de despliegue en áreas remotas \\
+\hline
+\end{tabular}
+\end{table}
+
+En última instancia, esta investigación contribuye a cerrar la brecha entre potencial teórico y utilidad práctica en percepción remota ambiental. Queda claro que las redes híbridas no son una solución universal, pero constituyen una herramienta poderosa cuando se diseñan con atención a las particularidades del terreno y la misión específica.

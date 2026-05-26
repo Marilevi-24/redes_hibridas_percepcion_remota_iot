@@ -1,0 +1,52 @@
+\section{Metodología de Implementación y Experimentación}
+
+\subsection{4.1 Plataforma Experimental}
+
+Resulta revelador observar cómo la brecha entre simulaciones teóricas y despliegues reales suele determinar el éxito o fracaso de arquitecturas híbridas. Para validar nuestra propuesta, construimos una plataforma experimental que combina elementos físicos y simulados a gran escala.
+
+La infraestructura se basa en nodos edge computing Raspberry Pi 4 y 5 equipados con sensores ambientales (temperatura, humedad, calidad del aire y suelo) que emulan condiciones terrestres. Estos nodos se comunican mediante protocolos LoRaWAN y 5G NR para la porción terrestre, mientras que la componente satelital se simula utilizando extensiones de NS-3 con modelos de canales NTN validados. Zhang et al. (2026) influyeron fuertemente en el diseño de esta plataforma, particularmente en la integración de capacidades edge analytics para procesamiento distribuido en escenarios ambientales.
+
+El entorno de prueba abarca tres escenarios principales: bosque templado (alta densidad de vegetación), zona costera (interferencia variable) y área urbana-rural (mezcla de conectividad). En total, desplegamos 120 nodos virtuales y 12 nodos físicos durante campañas de 72 horas continuas. Esta configuración mixta permite evaluar tanto rendimiento en condiciones controladas como robustez ante variabilidad real del canal.
+
+\subsection{4.2 Algoritmos de Procesamiento}
+
+Uno de los desafíos persistentes que surge al implementar fusión híbrida radica en equilibrar complejidad computacional con restricciones energéticas de los nodos remotos. Desarrollamos una suite de algoritmos que operan de forma escalonada entre edge y cloud.
+
+En la capa edge, empleamos filtrado de Kalman extendido para alineación temporal inicial y detección de anomalías ligera basada en isolation forest. Los datos pre-procesados viajan luego al componente de fusión descrito previamente, donde se aplican redes neuronales convolucionales ligeras (MobileNetV2 cuantizada) para extracción de características multi-modal. 
+
+Okafor et al. (2024) proporcionan directrices valiosas sobre validación de calidad de datos IoT que incorporamos para implementar chequeos de integridad antes de cualquier fusión. Particularmente útil resultó su énfasis en métricas de confiabilidad que adaptamos para ponderar dinámicamente fuentes satelitales versus terrestres según condiciones atmosféricas detectadas. Aunque estos algoritmos demuestran buena performance, cabe matizar que en periodos de extrema variabilidad ambiental la convergencia del filtro tiende a ralentizarse, requiriendo fallback a modos conservadores.
+
+\subsection{4.3 Métricas de Evaluación}
+
+Lejos de ser un asunto resuelto, la evaluación rigurosa de sistemas híbridos demanda métricas que capturen simultáneamente aspectos técnicos y utilidad ambiental. Definimos un conjunto multidimensional que va más allá de los indicadores clásicos de redes.
+
+La métrica principal de precisión combinada se define como:
+
+\begin{equation}
+P_{comb} = \alpha \cdot (1 - RMSE_{norm}) + \beta \cdot F1_{evento} + \gamma \cdot (1 - E_{norm})
+\label{eq:precision}
+\end{equation}
+
+donde \(RMSE_{norm}\) representa el error normalizado multi-variable, \(F1_{evento}\) la capacidad de detección de fenómenos ambientales críticos y \(E_{norm}\) el consumo energético normalizado. Los pesos \(\alpha, \beta, \gamma\) se ajustan según prioridad de la misión (por defecto 0.4, 0.4, 0.2).
+
+Siguiendo recomendaciones de Okafor et al. (2024), incorporamos exhaustivos chequeos de calidad de datos que incluyen completitud, precisión y consistencia temporal. Realizamos 50 ejecuciones Monte Carlo por escenario para garantizar significancia estadística, comparando contra baselines satelital puro, IoT terrestre aislado y una implementación híbrida de referencia.
+
+\begin{table}[h]
+\centering
+\caption{Parámetros principales de simulación y experimentación}
+\label{tab:parametros_simulacion}
+\begin{tabular}{ll}
+\hline
+Parámetro & Valor \\
+\hline
+Número de nodos IoT & 120 (12 físicos) \\
+Frecuencia satelital simulada & 15-30 min \\
+Protocolos terrestres & LoRaWAN + 5G NR \\
+Duración de campañas & 72 horas \\
+Iteraciones Monte Carlo & 50 por escenario \\
+Velocidad de datos edge & 0.5-2 FPS \\
+\hline
+\end{tabular}
+\end{table}
+
+En conjunto, esta metodología busca no solo demostrar mejoras cuantitativas, sino también generar insights accionables sobre las condiciones bajo las cuales las redes híbridas ofrecen mayor valor en misiones ambientales reales. Los resultados de estas evaluaciones se presentan en la siguiente sección.

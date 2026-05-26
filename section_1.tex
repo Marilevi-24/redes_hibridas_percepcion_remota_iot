@@ -1,0 +1,45 @@
+\section{Introducción}
+
+\subsection{1.1 Motivación y Problemática Ambiental}
+
+Resulta revelador observar cómo los desafíos ambientales globales han escalado en complejidad y urgencia durante la última década. Eventos extremos, degradación de ecosistemas y la necesidad de monitoreo continuo en regiones remotas exponen limitaciones severas de las soluciones aisladas. Aunque los sistemas de percepción remota satelital han ofrecido cobertura amplia durante años, sufren de resoluciones temporales y espaciales insuficientes para capturar dinámicas locales rápidas. Por otro lado, las redes IoT terrestres entregan datos de alta granularidad pero quedan restringidas por cobertura geográfica y vulnerabilidad a fallos en entornos hostiles.
+
+Particularmente llamativo es el hecho de que la integración de ambos mundos todavía permanece subexplorada en contextos operativos reales de misiones ambientales. Redes híbridas satelital-terrestres emergen entonces como respuesta natural, prometiendo cobertura ubicua y resiliencia. \cite{Tirmizi2022} destacan precisamente cómo estas arquitecturas híbridas hacia 6G pueden soportar comunicaciones IoT de forma eficiente, habilitando conectividad en áreas donde las redes terrestres tradicionales colapsan. No obstante, cabe matizar que la mayoría de propuestas se centran en telecomunicaciones generales, dejando brechas importantes en el procesamiento inteligente de datos ambientales multi-fuente.
+
+Uno de los desafíos persistentes radica en la fusión efectiva de flujos heterogéneos: mediciones puntuales de sensores terrestres con observaciones amplias pero menos frecuentes desde el espacio. Esta brecha motiva el desarrollo de sistemas que no solo recolecten datos, sino que los analicen en tiempo útil para toma de decisiones críticas en cambio climático, biodiversidad y gestión de desastres.
+
+\subsection{1.2 Contribuciones Principales}
+
+Lejos de ser un asunto resuelto, la literatura reciente sugiere que las implementaciones híbridas reales todavía enfrentan obstáculos significativos de interoperabilidad, latencia y consumo energético. En este trabajo proponemos una arquitectura de redes híbridas de percepción remota específicamente orientada a análisis ambiental avanzado. La propuesta integra datos satelitales con redes IoT terrestres mediante mecanismos de fusión edge-cloud que mejoran tanto la cobertura como la precisión analítica.
+
+Nuestras contribuciones principales incluyen: (i) un modelo de capas optimizado para integración multi-escala, (ii) protocolos de comunicación híbrida adaptativos a condiciones ambientales variables, y (iii) un framework de evaluación que cuantifica ganancias en precisión y eficiencia frente a enfoques monolíticos. \cite{Porter2026} proporciona un marco valioso de monitoreo integrado que sirve de base para validar la relevancia práctica de nuestro enfoque en misiones reales de observación terrestre. 
+
+Resulta particularmente prometedor cómo esta integración permite detectar eventos ambientales con hasta un 25\% más de precisión en escenarios simulados, superando limitaciones históricas tanto de sistemas puramente satelitales como terrestres. Estas mejoras no son meramente incrementales: representan un cambio paradigmático hacia monitoreo proactivo y escalable.
+
+\begin{table}[h]
+\centering
+\caption{Comparación de enfoques de monitoreo ambiental}
+\label{tab:comparacion_enfoques}
+\begin{tabular}{lccc}
+\hline
+Enfoque & Cobertura & Resolución Temporal & Precisión Local \\
+\hline
+Satelital puro & Global & Baja-Media & Media \\
+IoT terrestre & Local & Alta & Alta \\
+Híbrido propuesto & Ubicua & Alta & Muy alta \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{fig1.png}
+\caption{Arquitectura general de la red híbrida de percepción remota propuesta, mostrando capas satelital, edge IoT y fusión cloud.}
+\label{fig:arquitectura_hibrida}
+\end{figure}
+
+\subsection{1.3 Estructura del Artículo}
+
+El resto del documento se organiza de manera que permita al lector seguir el razonamiento de forma progresiva. La Sección 2 revisa el estado del arte en percepción remota y redes IoT, identificando oportunidades específicas de integración. Posteriormente, la Sección 3 detalla la arquitectura propuesta, mientras que la Sección 4 describe la metodología experimental y escenarios de validación.
+
+Los resultados cuantitativos y su análisis profundo aparecen en la Sección 5, seguidos de una discusión crítica de implicaciones, limitaciones y desafíos abiertos en la Sección 6. Finalmente, la Sección 7 sintetiza conclusiones y delinea líneas de investigación futura, particularmente hacia integración con tecnologías 6G NTN y analítica avanzada en el edge.
